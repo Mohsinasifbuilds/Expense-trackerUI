@@ -1,0 +1,4 @@
+.bar { display: flex; gap: 12px; background: white; padding: 14px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.bar input { flex: 1; padding: 11px; border: 1.5px solid #e2e8f0; border-radius: 10px; }
+.bar select { padding: 11px; border: 1.5px solid #e2e8f0; border-radius: 10px; }
+@media (max-width: 600px) { .bar { flex-direction: column; } }
