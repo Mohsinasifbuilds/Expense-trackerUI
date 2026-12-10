@@ -1,0 +1,12 @@
+.card { background: white; padding: 16px; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: 0.2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,0.1); }
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.badge { color: white; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+.date { color: #64748b; font-size: 12px; }
+.desc { color: #64748b; font-size: 14px; margin: 6px 0 12px; }
+.bottom { display: flex; justify-content: space-between; align-items: center; }
+.amount { color: #4f46e5; font-size: 18px; }
+.edit { background: #fef3c7; color: #92400e; padding: 6px 12px; border-radius: 8px; margin-right: 6px; }
+.delete { background: #fee2e2; color: #991b1b; padding: 6px 12px; border-radius: 8px; }
+.edit:hover { background: #fde68a; }
+.delete:hover { background: #fecaca; }
