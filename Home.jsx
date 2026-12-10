@@ -1,9 +1,9 @@
 import { useState, useEffect, useMemo } from 'react'
-import Header from '../../components/Header/Header.jsx'
-import Summary from '../../components/Summary/Summary.jsx'
-import ExpenseForm from '../../components/ExpenseForm/ExpenseForm.jsx'
-import SearchBar from '../../components/SearchBar/SearchBar.jsx'
-import ExpenseCard from '../../components/ExpenseCard/ExpenseCard.jsx'
+import Header from './Header.jsx'
+import Summary from './Summary.jsx'
+import ExpenseForm from './ExpenseForm.jsx'
+import SearchBar from './SearchBar.jsx'
+import ExpenseCard from './ExpenseCard.jsx'
 import styles from './Home.module.css'
 const CATEGORIES = ["All", "Food", "Transport", "Shopping", "Bills", "Health", "Entertainment", "Other"]
 function Home() {
@@ -56,4 +56,4 @@ function Home() {
     </div>
   )
 }
-export default Home
+export default Home 
