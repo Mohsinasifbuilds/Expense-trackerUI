@@ -1,0 +1,5 @@
+.header { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; padding: 28px 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.inner { max-width: 1100px; margin: 0 auto; }
+.inner h1 { font-size: 28px; }
+.inner p { opacity: 0.9; margin-top: 4px; }
+@media (max-width: 600px) { .inner h1 { font-size: 22px; } }
